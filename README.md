@@ -1,7 +1,6 @@
 # schema-compat
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-schema-compat)](https://pypi.org/project/trysac-schema-compat/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-schema-compat)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u050-schema-compat/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u050-schema-compat/actions/workflows/ci.yml)
 
 Detect breaking changes between two JSON Schema versions of an event under backward, forward or full compatibility, with JSON pointer paths
@@ -16,10 +15,12 @@ fails the build on incompatible ones.
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-schema-compat
+pip install "git+https://github.com/Trysac/u050-schema-compat"
 # or
-uv add trysac-schema-compat
+uv add "git+https://github.com/Trysac/u050-schema-compat"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
